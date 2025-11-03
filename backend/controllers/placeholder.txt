@@ -1,0 +1,1 @@
+Controller functions are implemented inline in routes for simplicity. You can refactor to controllers/* as needed.
